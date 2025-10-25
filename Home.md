@@ -1,5 +1,5 @@
 
-<img width="1500" height="360" alt="banner cvflix" src="https://github.com/user-attachments/assets/7d4d1517-1175-440b-8d04-ad83fd15c352" />
+<img width="1500" height="180" alt="cvflix banner" src="https://github.com/user-attachments/assets/bd8054dd-ba5b-41af-b5a2-b5007c581ea7" />
 
 &nbsp;
 
