@@ -1,4 +1,9 @@
-Bienvenido a CVFlix-Backend, una **plataforma de análisis automático de vídeo** basada en **computer vision** y **deep learning**. Permite analizar vídeos y extraer información clave de manera automatizada.
+
+<img width="1500" height="360" alt="banner cvflix" src="https://github.com/user-attachments/assets/7d4d1517-1175-440b-8d04-ad83fd15c352" />
+
+&nbsp;
+
+Bienvenido a la wiki del backend de CVFlix, una **plataforma de análisis automático de vídeo** basada en **computer vision** y **deep learning**. Permite analizar vídeos y extraer información clave de manera automatizada.
 
 ---
 
