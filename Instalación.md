@@ -110,7 +110,7 @@ bash install.sh --clean
 
 Ejecutar siempre `bash install.sh` desde la carpeta raíz del proyecto.
 - Si la instalación de dlib falla, el script continúa y face recognition se omite.
-- En macOS ARM, se instalará automáticamente tensorflow-macos y tensorflow-metal.
+- En macOS ARM, se instalará automáticamente `tensorflow-macos` y `tensorflow-metal`.
 - Para detener el servidor, presionar Ctrl+C.
 - Para eliminar completamente el entorno y archivos generados, usar `bash install.sh --clean`.
 
