@@ -19,19 +19,19 @@ Bienvenido a la wiki del backend de CVFlix, una **plataforma de análisis autom�
 
 ## Funcionalidades principales
 
-### 1. Detección facial
+### Detección facial
 Identifica rostros en los vídeos y permite su seguimiento a lo largo de la secuencia.
 
-### 2. Reconocimiento de actores
+### Reconocimiento de actores
 Reconoce a los actores presentes en cada escena y mantiene un registro de su aparición.
 
-### 3. Análisis de emociones
+### Análisis de emociones
 Detecta emociones faciales para evaluar la expresividad de los actores.
 
-### 4. Clasificación de planos
+### Clasificación de planos
 Clasifica los planos cinematográficos según el tipo de toma (primer plano, plano medio, plano general, etc.).
 
-### 5. Evaluación de composición, iluminación y color
+### Evaluación de composición, iluminación y color
 Analiza la composición visual, la iluminación y el uso del color en cada escena para evaluar la estética del vídeo.
 
 ---
