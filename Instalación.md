@@ -1,8 +1,7 @@
 
-<img width="1500" height="180" alt="banner instalacion cvflix" src="https://github.com/user-attachments/assets/45f114d3-a66b-4ec2-86bc-b084aa4879ff" />
+<img width="1500" height="180" alt="banner insta cvflix" src="https://github.com/user-attachments/assets/97e59e4d-607f-494c-8295-c71b768e5d99" />
 
-
-<br> 
+&nbsp;
 
 Bienvenido a la guía de instalación del **backend de CVFlix**, una plataforma de análisis automático de vídeo basada en **computer vision** y **deep learning**.
 
