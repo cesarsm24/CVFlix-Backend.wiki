@@ -19,7 +19,7 @@ No es necesario instalar manualmente la mayoría de herramientas. El script `ins
 - Instalar todas las dependencias de Python.
 - Configurar archivos de entorno y scripts auxiliares para ejecutar el servidor.
 
-> Se recomienda tener conexión a Internet estable, ya que el script descargará paquetes y dependencias.
+> Se recomienda tener conexión a Internet estable y suficiente espacio en disco (al menos 5 GB libres) para descargar dependencias y almacenar datos temporales.
 
 ---
 
