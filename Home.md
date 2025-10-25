@@ -7,7 +7,7 @@ Bienvenido a la wiki del backend de CVFlix, una **plataforma de análisis autom�
 
 ---
 
-## Autor y contexto
+## 👤 Autor y contexto
 - **Autor:** César Sánchez Montes  
 - **Asignatura:** Imagen Digital  
 - **Facultad:** Escuela Politécnica de Cáceres  
@@ -17,24 +17,24 @@ Bienvenido a la wiki del backend de CVFlix, una **plataforma de análisis autom�
 
 ---
 
-## Funcionalidades principales
+## ⚡ Funcionalidades principales
 
-### Detección facial
+### 🧠 Detección facial
 Identifica rostros en los vídeos y permite su seguimiento a lo largo de la secuencia.
 
-### Reconocimiento de actores
+### 🎭 Reconocimiento de actores
 Reconoce a los actores presentes en cada escena y mantiene un registro de su aparición.
 
-### Análisis de emociones
+### 😊 Análisis de emociones
 Detecta emociones faciales para evaluar la expresividad de los actores.
 
-### Clasificación de planos
+### 🎬 Clasificación de planos
 Clasifica los planos cinematográficos según el tipo de toma (primer plano, plano medio, plano general, etc.).
 
-### Evaluación de composición, iluminación y color
+### 🎨 Evaluación de composición, iluminación y color
 Analiza la composición visual, la iluminación y el uso del color en cada escena para evaluar la estética del vídeo.
 
 ---
 
-## Instalación
+## 🛠 Instalación
 La guía de instalación detallada está disponible en la [página de instalación](./Instalación).
