@@ -12,9 +12,9 @@ No es necesario instalar manualmente la mayoría de herramientas. El script `ins
 
 - Detectar el sistema operativo y arquitectura.
 - Instalar herramientas básicas del sistema:
-  - macOS: Homebrew, Xcode Command Line Tools.
-  - Linux/WSL: wget, curl, git (según distribución: Ubuntu, Debian, Fedora, Arch).
-- Instalar Conda si no está presente.
+  - macOS: `Homebrew`, `Xcode Command Line Tools`.
+  - Linux/WSL: `wget`, `curl`, `git` (según distribución: Ubuntu, Debian, Fedora, Arch).
+- Instalar `Conda` si no está presente.
 - Crear un entorno Python específico para CVFlix.
 - Instalar todas las dependencias de Python.
 - Configurar archivos de entorno y scripts auxiliares para ejecutar el servidor.
@@ -109,7 +109,7 @@ bash install.sh --clean
 ## 6️⃣ Consideraciones importantes
 
 Ejecutar siempre `bash install.sh` desde la carpeta raíz del proyecto.
-- Si la instalación de dlib falla, el script continúa y face recognition se omite.
+- Si la instalación de `dlib` falla, el script continúa y `face recognition` se omite.
 - En macOS ARM, se instalará automáticamente `tensorflow-macos` y `tensorflow-metal`.
 - Para detener el servidor, presionar Ctrl+C.
 - Para eliminar completamente el entorno y archivos generados, usar `bash install.sh --clean`.
